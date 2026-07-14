@@ -1,0 +1,8 @@
+[
+  { "id": "proj-pingyi", "name": "Ping Yi Court HDB Project", "totalEmployees": 150 },
+  { "id": "proj-keppel", "name": "Keppel Project", "totalEmployees": 85 },
+  { "id": "proj-hq", "name": "Headquarters", "totalEmployees": 45 },
+  { "id": "proj-bedoksouth", "name": "Bedok South Horizon HDB Project", "totalEmployees": 120 },
+  { "id": "proj-jurong", "name": "Jurong Innovation District Site", "totalEmployees": 95 },
+  { "id": "proj-sentosa", "name": "Sentosa Gateway Upgrade Project", "totalEmployees": 60 }
+]

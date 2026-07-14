@@ -1,0 +1,8 @@
+{
+  "name": "Kamusta ka?",
+  "description": "An anonymous well-being survey and support platform for employees. Track physical fatigue, mental health, and stress, with targeted resources including sports like Hyrox, Basketball, and Badminton for healthy stress-release.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
